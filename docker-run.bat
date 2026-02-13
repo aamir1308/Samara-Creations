@@ -1,0 +1,3 @@
+@echo off
+echo Starting Samara-Creations...
+docker-compose up
